@@ -1,0 +1,34 @@
+# Flutter
+.buildlog/
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+flutter_*.png
+linked_tensorflow/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Android
+android/.gradle/
+android/app/build/
+
+# iOS
+ios/Pods/
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+
+# Desktop (opsional, kalau dipakai)
+linux/build/
+macos/Build/
+windows/Runner/Debug/
+windows/Runner/Release/
+
+# OS junk
+.DS_Store
+Thumbs.db
+*.log
